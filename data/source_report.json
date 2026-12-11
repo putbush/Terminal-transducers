@@ -1,0 +1,39 @@
+{
+  "source": "OpenCorpora, опубликованный словарь pymorphy3-dicts-ru",
+  "source_url": "https://opencorpora.org/",
+  "dictionary_package": "2.4.417150.4580142",
+  "extractor_package": "2.0.6",
+  "source_revision": "417150",
+  "dictionary_compiled_at": "2022-01-08T22:09:24.565962",
+  "license": "CC BY-SA 3.0 (данные); MIT (код пакетов)",
+  "accepted_lemmas": 41751,
+  "checked_positions": 501012,
+  "teaching_lemmas": 49,
+  "by_model": {
+    "a": 6194,
+    "e": 242,
+    "hard_m": 21125,
+    "ie": 3699,
+    "indeclinable": 664,
+    "iy_m": 340,
+    "iya": 3069,
+    "o": 1090,
+    "soft_f": 3398,
+    "soft_m": 1193,
+    "y_m": 403,
+    "ya": 334
+  },
+  "note": "Объём проверен по этому источнику; это не оценка покрытия всего русского языка.",
+  "original_selection_counts": {
+    "noun_records": 105509,
+    "non_russian_or_compound": 1554,
+    "proper_names_labels_or_incomplete_number": 46413,
+    "не соответствует 12 моделям": 14028,
+    "нет полного набора из 12 позиций": 135,
+    "различающиеся парадигмы одной леммы": 806
+  },
+  "frequency_source": "wordfreq 3.1.1, large_ru",
+  "added": 4089,
+  "replaced": 4089,
+  "exception_lemmas": 4072
+}
